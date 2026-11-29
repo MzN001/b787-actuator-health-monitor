@@ -237,3 +237,7 @@ python -m acumain.build_artifacts          # writes acumain/artifacts/ for the a
 | `public_replay/` | Builds the public copy at acumain.vercel.app: `build.py` records the reviews from the running app, relabels the aircraft, removes the raw readings and writes a static site whose `api.js` answers from those recordings |
 | `demo/day2/` | The scripts that record and narrate the demo video |
 | `dashboard/`, `deliverables/` (other files), `demo/` (other files), `risk_model/risk_model.py` | Day 1 work on the first, 36-row dataset, kept for reference |
+
+## Credits
+Original repository: [Mohammad-Umar7/b787-actuator-health-monitor](https://github.com/Mohammad-Umar7/b787-actuator-health-monitor) by @Mohammad-Umar7.
+This copy is maintained by [@MzN001](https://github.com/MzN001).
